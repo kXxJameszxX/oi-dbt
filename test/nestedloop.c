@@ -4,7 +4,7 @@
  */
 
 int main(int argc, char *argv[]) {
-#define LENGTH 21
+#define LENGTH 18
   int n = LENGTH;
   int a, b, c, d, e, f, x=0;
 
